@@ -58,6 +58,7 @@ render_page() {
   <meta property="og:url" content="${BASE_URL%/}$route" />
   <meta property="og:locale" content="ru_RU" />
   <meta name="twitter:card" content="summary_large_image" />
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2252859516613245" crossorigin="anonymous"></script>
   <link rel="stylesheet" href="/assets/css/styles.css" />
   <link rel="stylesheet" href="/assets/css/print.css" />
   <script type="application/ld+json">
@@ -225,10 +226,10 @@ while IFS=$'\t' read -r grade_id grade_label grade_color grade_soft topic_slug t
     "klass/$grade_id/$topic_slug/index.html" \
     "/klass/$grade_id/$topic_slug/" \
     "topic" \
-    "$topic_title — $grade_label | Math Kids" \
-    "$topic_title для учеников $grade_genitive: игра, тест и лист заданий по теме." \
-    "<a href=\"/\">Главная</a><a href=\"/klass/\">Классы</a><a href=\"/klass/$grade_id/\">$grade_label</a><span>$topic_title</span>" \
-    "$topic_title" \
+    "${topic_title} — ${grade_label} | Math Kids" \
+    "${topic_title} для учеников ${grade_genitive}: игра, тест и лист заданий по теме." \
+    "<a href=\"/\">Главная</a><a href=\"/klass/\">Классы</a><a href=\"/klass/${grade_id}/\">${grade_label}</a><span>${topic_title}</span>" \
+    "${topic_title}" \
     "$topic_summary" \
     "$grade_id" \
     "$topic_slug"
@@ -237,10 +238,10 @@ while IFS=$'\t' read -r grade_id grade_label grade_color grade_soft topic_slug t
     "klass/$grade_id/$topic_slug/game/index.html" \
     "/klass/$grade_id/$topic_slug/game/" \
     "format" \
-    "Игра: $topic_title — $grade_label | Math Kids" \
-    "Игровой режим по теме «$topic_title» для учеников $grade_genitive." \
-    "<a href=\"/\">Главная</a><a href=\"/klass/\">Классы</a><a href=\"/klass/$grade_id/\">$grade_label</a><a href=\"/klass/$grade_id/$topic_slug/\">$topic_title</a><span>Игра</span>" \
-    "Игра: $topic_title" \
+    "Игра: ${topic_title} — ${grade_label} | Math Kids" \
+    "Игровой режим по теме «${topic_title}» для учеников ${grade_genitive}." \
+    "<a href=\"/\">Главная</a><a href=\"/klass/\">Классы</a><a href=\"/klass/${grade_id}/\">${grade_label}</a><a href=\"/klass/${grade_id}/${topic_slug}/\">${topic_title}</a><span>Игра</span>" \
+    "Игра: ${topic_title}" \
     "$topic_summary" \
     "$grade_id" \
     "$topic_slug" \
@@ -250,10 +251,10 @@ while IFS=$'\t' read -r grade_id grade_label grade_color grade_soft topic_slug t
     "klass/$grade_id/$topic_slug/game/play/index.html" \
     "/klass/$grade_id/$topic_slug/game/play/" \
     "activity" \
-    "Играть: $topic_title — $grade_label | Math Kids" \
-    "Интерактивная математическая игра по теме «$topic_title» для учеников $grade_genitive." \
-    "<a href=\"/\">Главная</a><a href=\"/klass/\">Классы</a><a href=\"/klass/$grade_id/\">$grade_label</a><a href=\"/klass/$grade_id/$topic_slug/\">$topic_title</a><a href=\"/klass/$grade_id/$topic_slug/game/\">Игра</a><span>Старт</span>" \
-    "Играть: $topic_title" \
+    "Играть: ${topic_title} — ${grade_label} | Math Kids" \
+    "Интерактивная математическая игра по теме «${topic_title}» для учеников ${grade_genitive}." \
+    "<a href=\"/\">Главная</a><a href=\"/klass/\">Классы</a><a href=\"/klass/${grade_id}/\">${grade_label}</a><a href=\"/klass/${grade_id}/${topic_slug}/\">${topic_title}</a><a href=\"/klass/${grade_id}/${topic_slug}/game/\">Игра</a><span>Старт</span>" \
+    "Играть: ${topic_title}" \
     "$topic_summary" \
     "$grade_id" \
     "$topic_slug" \
@@ -264,10 +265,10 @@ while IFS=$'\t' read -r grade_id grade_label grade_color grade_soft topic_slug t
     "klass/$grade_id/$topic_slug/test/index.html" \
     "/klass/$grade_id/$topic_slug/test/" \
     "format" \
-    "Тест: $topic_title — $grade_label | Math Kids" \
-    "Тест по теме «$topic_title» для учеников $grade_genitive с мгновенной проверкой." \
-    "<a href=\"/\">Главная</a><a href=\"/klass/\">Классы</a><a href=\"/klass/$grade_id/\">$grade_label</a><a href=\"/klass/$grade_id/$topic_slug/\">$topic_title</a><span>Тест</span>" \
-    "Тест: $topic_title" \
+    "Тест: ${topic_title} — ${grade_label} | Math Kids" \
+    "Тест по теме «${topic_title}» для учеников ${grade_genitive} с мгновенной проверкой." \
+    "<a href=\"/\">Главная</a><a href=\"/klass/\">Классы</a><a href=\"/klass/${grade_id}/\">${grade_label}</a><a href=\"/klass/${grade_id}/${topic_slug}/\">${topic_title}</a><span>Тест</span>" \
+    "Тест: ${topic_title}" \
     "$topic_summary" \
     "$grade_id" \
     "$topic_slug" \
@@ -277,10 +278,10 @@ while IFS=$'\t' read -r grade_id grade_label grade_color grade_soft topic_slug t
     "klass/$grade_id/$topic_slug/test/play/index.html" \
     "/klass/$grade_id/$topic_slug/test/play/" \
     "activity" \
-    "Пройти тест: $topic_title — $grade_label | Math Kids" \
-    "Мини-тест по математике на тему «$topic_title» для учеников $grade_genitive." \
-    "<a href=\"/\">Главная</a><a href=\"/klass/\">Классы</a><a href=\"/klass/$grade_id/\">$grade_label</a><a href=\"/klass/$grade_id/$topic_slug/\">$topic_title</a><a href=\"/klass/$grade_id/$topic_slug/test/\">Тест</a><span>Старт</span>" \
-    "Тест: $topic_title" \
+    "Пройти тест: ${topic_title} — ${grade_label} | Math Kids" \
+    "Мини-тест по математике на тему «${topic_title}» для учеников ${grade_genitive}." \
+    "<a href=\"/\">Главная</a><a href=\"/klass/\">Классы</a><a href=\"/klass/${grade_id}/\">${grade_label}</a><a href=\"/klass/${grade_id}/${topic_slug}/\">${topic_title}</a><a href=\"/klass/${grade_id}/${topic_slug}/test/\">Тест</a><span>Старт</span>" \
+    "Тест: ${topic_title}" \
     "$topic_summary" \
     "$grade_id" \
     "$topic_slug" \
@@ -291,10 +292,10 @@ while IFS=$'\t' read -r grade_id grade_label grade_color grade_soft topic_slug t
     "klass/$grade_id/$topic_slug/worksheet/index.html" \
     "/klass/$grade_id/$topic_slug/worksheet/" \
     "format" \
-    "Лист заданий: $topic_title — $grade_label | Math Kids" \
-    "Лист заданий по теме «$topic_title» для учеников $grade_genitive." \
-    "<a href=\"/\">Главная</a><a href=\"/klass/\">Классы</a><a href=\"/klass/$grade_id/\">$grade_label</a><a href=\"/klass/$grade_id/$topic_slug/\">$topic_title</a><span>Лист заданий</span>" \
-    "Лист заданий: $topic_title" \
+    "Лист заданий: ${topic_title} — ${grade_label} | Math Kids" \
+    "Лист заданий по теме «${topic_title}» для учеников ${grade_genitive}." \
+    "<a href=\"/\">Главная</a><a href=\"/klass/\">Классы</a><a href=\"/klass/${grade_id}/\">${grade_label}</a><a href=\"/klass/${grade_id}/${topic_slug}/\">${topic_title}</a><span>Лист заданий</span>" \
+    "Лист заданий: ${topic_title}" \
     "$topic_summary" \
     "$grade_id" \
     "$topic_slug" \
@@ -304,10 +305,10 @@ while IFS=$'\t' read -r grade_id grade_label grade_color grade_soft topic_slug t
     "klass/$grade_id/$topic_slug/worksheet/print/index.html" \
     "/klass/$grade_id/$topic_slug/worksheet/print/" \
     "activity" \
-    "Печать листа заданий: $topic_title — $grade_label | Math Kids" \
-    "Лист заданий формата A4 по теме «$topic_title» для учеников $grade_genitive." \
-    "<a href=\"/\">Главная</a><a href=\"/klass/\">Классы</a><a href=\"/klass/$grade_id/\">$grade_label</a><a href=\"/klass/$grade_id/$topic_slug/\">$topic_title</a><a href=\"/klass/$grade_id/$topic_slug/worksheet/\">Лист заданий</a><span>Печать</span>" \
-    "Лист заданий: $topic_title" \
+    "Печать листа заданий: ${topic_title} — ${grade_label} | Math Kids" \
+    "Лист заданий формата A4 по теме «${topic_title}» для учеников ${grade_genitive}." \
+    "<a href=\"/\">Главная</a><a href=\"/klass/\">Классы</a><a href=\"/klass/${grade_id}/\">${grade_label}</a><a href=\"/klass/${grade_id}/${topic_slug}/\">${topic_title}</a><a href=\"/klass/${grade_id}/${topic_slug}/worksheet/\">Лист заданий</a><span>Печать</span>" \
+    "Лист заданий: ${topic_title}" \
     "$topic_summary" \
     "$grade_id" \
     "$topic_slug" \
@@ -318,10 +319,10 @@ while IFS=$'\t' read -r grade_id grade_label grade_color grade_soft topic_slug t
     "klass/$grade_id/$topic_slug/worksheet/answers/index.html" \
     "/klass/$grade_id/$topic_slug/worksheet/answers/" \
     "activity" \
-    "Ответы: $topic_title — $grade_label | Math Kids" \
-    "Страница ответов для листа заданий по теме «$topic_title» для учеников $grade_genitive." \
-    "<a href=\"/\">Главная</a><a href=\"/klass/\">Классы</a><a href=\"/klass/$grade_id/\">$grade_label</a><a href=\"/klass/$grade_id/$topic_slug/\">$topic_title</a><a href=\"/klass/$grade_id/$topic_slug/worksheet/\">Лист заданий</a><span>Ответы</span>" \
-    "Ответы: $topic_title" \
+    "Ответы: ${topic_title} — ${grade_label} | Math Kids" \
+    "Страница ответов для листа заданий по теме «${topic_title}» для учеников ${grade_genitive}." \
+    "<a href=\"/\">Главная</a><a href=\"/klass/\">Классы</a><a href=\"/klass/${grade_id}/\">${grade_label}</a><a href=\"/klass/${grade_id}/${topic_slug}/\">${topic_title}</a><a href=\"/klass/${grade_id}/${topic_slug}/worksheet/\">Лист заданий</a><span>Ответы</span>" \
+    "Ответы: ${topic_title}" \
     "$topic_summary" \
     "$grade_id" \
     "$topic_slug" \
